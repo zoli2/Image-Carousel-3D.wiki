@@ -3,7 +3,7 @@
 ##### To have a responsive webpage, every dimension is relative to the width (w) of the page section that contains the image carousel.
 
 ##### Seen from an angle, the pictures move on a ellipsis. Seen from top, the pictures move on a circle.
-> The long diameter / major axis of the ellipsis is 0.6 * w long. Consider the minor axis half as long as the major axis.
+> The long diameter / major axis of the ellipsis is 0.6 * w long. Let's consider the minor axis half as long as the major axis.
 
 ##### A picture is closest to the viewer, when its position coordinates are:
 > (w/2, 0.77 * w * 0.55)
