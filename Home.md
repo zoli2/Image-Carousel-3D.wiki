@@ -1,7 +1,4 @@
-Welcome to the ImageCarousel wiki!
-
-# Image Carousel
-## Annotations for *carousel.js* - See project files
+# **Image Carousel** - Annotations for **carousel.js**
 
 ##### To have a responsive webpage, every dimension is relative to the width (w) of the page section that contains the image carousel.
 
